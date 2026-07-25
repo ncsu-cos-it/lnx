@@ -1,2 +1,2 @@
 #!/bin/sh
-cat /etc/issue | cut -f1 -d'\'
+cat /etc/os-release  | grep PRETTY_NAME | cut -f2 -d=
