@@ -6,7 +6,7 @@ autoload -U colors && colors
 # PROMPT="%{$fg[red]%}$USER@%m:%{$reset_color%}%{$fg[blue]%}%~ $ %{$reset_color%}"
 # PROMPT=%m%#
 # PROMPT="%{$fg_bold[green]%}$USER@%m:%{$reset_color%}%{$fg_bold[blue]%}%~ $ %{$reset_color%}"
-PROMPT="%{$fg[red]%}$USER@%m:%{$reset_color%}%{$fg[blue]%}%~ $ %{$reset_color%}"
+PROMPT="%{$fg[green]%}$USER@%m:%{$reset_color%}%{$fg[blue]%}%~ $ %{$reset_color%}"
 
 ###############################################
 # HISTORY Configuration
