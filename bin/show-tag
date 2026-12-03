@@ -30,7 +30,7 @@ if [ -f "$CONFDIR/Tag.txt" ]
      fi
      if [ -s "/tmp/$SN.json" ]
      then
-	 Tag=`jq '. .rows[0].asset_tag' $SN.json`
+	 Tag=`jq '. .rows[0].asset_tag' /tmp/$SN.json`
 	 echo $Tag
      else
 	 echo "Missing VPN connection"
