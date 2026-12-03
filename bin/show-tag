@@ -31,7 +31,6 @@ if [ -f "$CONFDIR/Tag.txt" ]
      if [ -s "/tmp/$SN.json" ]
      then
 	 Tag=`jq '. .rows[0].asset_tag' /tmp/$SN.json`
-	 echo $Tag
      else
 	 echo "Missing VPN connection"
 	 exit 0
@@ -44,5 +43,5 @@ if [ -f "$CONFDIR/Tag.txt" ]
         echo $Tag > $CONFDIR/Tag.txt
         echo $Tag
      fi
-     /bin/rm /tmp/$SN.txt
+     /bin/rm /tmp/$SN.json
 fi
